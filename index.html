@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jajanan Khas Jawa – Pesan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="pill-link" href="kasir.html">Halaman Kasir</a>
+    <p class="eyebrow">Warisan Nusantara</p>
+    <h1>Jajanan Khas Jawa</h1>
+    <p class="sub">Pesan jajanan, lajeng mlebet teng kasir</p>
+    <span class="hint">Nulis nama, milih menu, lajeng mbayar teng kasir</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kartu nama-box">
+    <label for="pelanggan">Asmane njenengan</label>
+    <input id="pelanggan" maxlength="40" placeholder="Tulis asmane njenengan teng mriki" autocomplete="name">
+  </section>
+
+  <div class="layout">
+    <section>
+      <h2>Menu</h2>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <aside id="keranjang" class="kartu keranjang">
+      <h2>Keranjang</h2>
+      <div id="isi"></div>
+      <div class="total"><span>Total</span><b id="total">Rp0</b></div>
+      <button id="btnPesan" class="btn-besar" disabled>Mbayar teng Kasir</button>
+      <p id="status" class="status" role="status"></p>
+    </aside>
+  </div>
+</main>
+
+<a id="bar" class="bar" href="#keranjang" hidden>
+  <span><b id="barJumlah">0 item</b><span id="barTotal">Rp0</span></span>
+  <span>Lihat keranjang ↓</span>
+</a>
+<script type="module" src="config.js"></script>
+</body>
+</html>
